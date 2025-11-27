@@ -1,0 +1,7 @@
+google-adk
+opentelemetry-instrumentation-google-genai
+aiohttp
+tenacity
+python-dotenv
+aiosqlite
+requests
